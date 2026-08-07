@@ -5,7 +5,6 @@
 <a href="https://devincodes.me">Portfolio</a> ·
 <a href="https://linkedin.com/in/devinmyerspsu">LinkedIn</a> ·
 <a href="mailto:Dmyers5706@gmail.com">Email</a> ·
-<a href="https://handsforhearts.health">HandsForHearts</a>
 </td>
 </tr>
 </table>
