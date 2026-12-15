@@ -26,7 +26,7 @@ I build **AI agents**, **on-device ML**, **autonomous systems**, and the occasio
 ▸ Founded an **FRC robotics team** from zero → top-20 globally at World Championships · Programming Lead @ **Penn State RI3D** · open-sourced code reaching 500+ FIRST teams<br>
 ▸ **ColorStack Fellow** (1 of 250 from 3,000+) · NSBE Technical Committee · Treasurer @ PSU Quantum Student Society
 
-Currently building **Patches' Postmates** (UE5 game starring my cat), **Nook** (open-source macOS notch app), a **Storedog A/B traffic split** from DASH '26, a **local trace capture CLI**, and a **Pokémon-style RPG portfolio**.
+Currently building **Nook** (open-source macOS notch app), a **Storedog A/B traffic split** from DASH '26, a **local trace capture CLI**
 
 **Tech Stack** ⚙️
 
