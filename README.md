@@ -20,6 +20,7 @@ I build **AI agents**, **on-device ML**, **autonomous systems**, and the occasio
 ▸ **ClaudeDJ** @ UC Berkeley AI Hackathon '26 · autonomous DJ agent on Claude Code SDK + custom MCP server · reposted by **Deepgram** & **freeCodeCamp**<br>
 ▸ **HackPrinceton '25** · Lumos.health · 2× track winner · smartphone photo → noma triage in 8–12 seconds<br>
 ▸ **LA Hacks '26** · Pixel Truth · ROBLOX Civility Challenge winner<br>
+▸ **TartanHacks** · Assisto · BNY track winner<br>
 ▸ **Hack the North '26** · Is It Done Yet · mixed reality cooking coach on Meta Quest 3S<br>
 ▸ Research Assistant @ **Penn State HAOV** · high-speed off-road autonomous vehicle · ROS2 · NVIDIA Jetson · LiDAR perception @ 40–60 Hz<br>
 ▸ Founded an **FRC robotics team** from zero → top-20 globally at World Championships · Programming Lead @ **Penn State RI3D** · open-sourced code reaching 500+ FIRST teams<br>
