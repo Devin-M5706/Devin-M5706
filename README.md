@@ -2,6 +2,8 @@
 
 <img src="assets/shaymin.jpeg" width="420" alt="sleepy shaymin" />
 
+<sub><i>that's Shaymin, my favorite Pokémon 💚</i></sub>
+
 <a href="https://devincodes.me"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7EE787&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Devin+%F0%9F%91%8B;CompE+%40+Penn+State+'28;Building+things+that+sound+fake+until+they+ship;Open+source+%40+Datadog+%F0%9F%90%B6" alt="typing intro" /></a>
 
 <a href="https://devincodes.me"><img src="https://img.shields.io/badge/Portfolio-devincodes.me-7ee787?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
